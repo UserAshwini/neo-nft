@@ -31,7 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # vercel
 .vercel
@@ -41,7 +40,6 @@ yarn-error.log*
 next-env.d.ts
 
 node_modules
-.env
 
 # Hardhat files
 /cache
@@ -56,3 +54,7 @@ node_modules
 
 # Hardhat Ignition default folder for deployments against a local node
 ignition/deployments/chain-31337
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
